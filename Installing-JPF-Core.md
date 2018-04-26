@@ -1,4 +1,4 @@
-The JPF-Core exercises are located within the jpf-core folder in the root of the directory.
+The JPF-Core exercises are located within the jpf-core folder in the root of the directory. This project is too big for github, clone it according to the slides within the your/path/to/SoftwareSafetySecurity18 directory and then build it to make sure you build the jar file necessary for compilation. 
 
 Open eclipse with the workspace directory your/path/to/SoftwareSafetySecurity18
 
@@ -21,4 +21,36 @@ You should be able to see the
 >BUILD SUCCESSFUL
 >Total time: 981 milliseconds
 
-You can now run the files like run.sh in the jpf-core directory.
+You can now run the files like run.sh in the jpf directory.
+
+Your eclipse should look something like this
+
+
+![](https://i.imgur.com/9jkQXMO.png)
+
+> ghenning@red-10:~/git/SoftwareSafetySecurity18/jpf$ bash run.sh HelloWorld
+> JavaPathfinder core system v8.0 - (C) 2005-2014 United States Government. All rights reserved.
+
+
+> ====================================================== system under test
+> HelloWorld.main()
+
+> ====================================================== search started: 4/26/18 3:46 PM
+> I won't say it!
+
+> ====================================================== results
+> no errors detected
+
+> ====================================================== statistics
+> elapsed time:       00:00:00
+> states:             new=1,visited=0,backtracked=1,end=1
+> search:             maxDepth=1,constraints=0
+> choice generators:  thread=1 (signal=0,lock=1,sharedRef=0,threadApi=0,reschedule=0), data=0
+> heap:               new=348,released=11,maxLive=0,gcCycles=1
+> instructions:       3164
+> max memory:         481MB
+> loaded code:        classes=60,methods=1324
+
+> ====================================================== search finished: 4/26/18 3:46 PM
+> ghenning@red-10:~/git/SoftwareSafetySecurity18/jpf$ 
+>  
