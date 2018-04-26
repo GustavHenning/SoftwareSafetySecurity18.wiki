@@ -21,4 +21,4 @@ You should be able to see the
 >BUILD SUCCESSFUL
 >Total time: 981 milliseconds
 
-You can now run the files like hello.sh in the jpf-core directory.
+You can now run the files like run.sh in the jpf-core directory.
